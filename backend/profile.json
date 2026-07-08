@@ -1,0 +1,17 @@
+{
+    "first_name": "Anudeep",
+    "last_name": "Veggalam",
+    "email": "YOUR_EMAIL",
+    "phone": "9014085164",
+    "city": "Khammam",
+    "state": "Telangana",
+    "country": "India",
+    "experience": "Amazon QAE Intern",
+    "skills": [
+        "Java",
+        "Selenium",
+        "Playwright",
+        "SQL",
+        "API Testing"
+    ]
+}
